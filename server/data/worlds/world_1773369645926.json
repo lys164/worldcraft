@@ -1,0 +1,146 @@
+{
+  "world": {
+    "world_name": "深海帝國",
+    "tagline": "光線抵達不了的地方，文明正在盛放",
+    "genre": "海洋奇幻",
+    "tone": "神秘 壓迫 壯闊",
+    "premise": "人類不知道的是，深海一萬公尺之下，一個存在了三千年的水下文明正值黃昏。珊瑚王都的女王正被接連的地震動搖統治，沉船墓地的古物顯示有外來者即將到來，而地熱裂谷深處，更古老的存在正在甦醒。",
+    "core_rules": [
+      "深海居民通過皮膚上的發光器官進行情感交流，顏色代表不同情緒。",
+      "王都法律禁止任何人接近地熱裂谷，違者永久放逐至暗流帶。",
+      "陸地文物（沉船遺物）被視為聖物，非祭司不可觸碰。",
+      "深海帝國信仰「洋流之母」，每逢地震須舉行安撫儀式。"
+    ],
+    "id": "world_1773369645926",
+    "cover_image_url": "",
+    "map_background_url": ""
+  },
+  "nodes": [
+    {
+      "id": "node_001",
+      "name": "珊瑚王都",
+      "node_type": "location",
+      "description": "深海帝國的政治核心，由萬年珊瑚礁構成的巨大城市，發光的珊瑚樹照亮整個海底平原。王都最高處是女王的水晶宮，平靜時如夢似幻，地震時則是最危險的地方。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 400,
+        "y": 200
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_002",
+      "name": "深淵祭壇",
+      "node_type": "location",
+      "description": "位於王都以東的神聖地點，祭司在此進行每年一次的洋流儀式。祭壇由神秘黑石構成，地震前總是會有異常的生物電波發出，如同某種預警。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 700,
+        "y": 150
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_003",
+      "name": "沉船墓地",
+      "node_type": "location",
+      "description": "王都邊緣的禁區，數百艘來自陸地的沉船在此沉睡，覆蓋著海藻和珊瑚。陸地文物在此堆積，偶有探索者前往，但能帶著發現安然離開的人屈指可數。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 200,
+        "y": 350
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_004",
+      "name": "發光生物帶",
+      "node_type": "location",
+      "description": "中層海域的奇異地帶，無數發光生物聚集，形成一條可見的光帶。深海居民用它導航，但此處電磁場混亂，靠近時會出現幻覺或記憶紊亂。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 850,
+        "y": 300
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_005",
+      "name": "地熱裂谷",
+      "node_type": "location",
+      "description": "帝國最深處的禁地，高溫噴流從地殼裂縫噴出。最近地震後，裂谷口開始出現從未見過的嶄新生物，祭司堅稱是「洋流之母」的使者，科學派則認為是更不祥的信號。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 500,
+        "y": 550
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    }
+  ],
+  "characters": [
+    {
+      "id": "char_001",
+      "name": "藍鰭女王",
+      "role": "深海帝國統治者",
+      "description": "統治帝國三百年的女王，皮膚呈深藍色，鰭翼展開時有三公尺寬。她見過帝國最繁盛的時代，現在正默默承受著一切崩壞的預兆。情感表達極為剋制，但發光器官從不說謊。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_001",
+      "chat_enabled": true
+    },
+    {
+      "id": "char_002",
+      "name": "珊瑚祭司",
+      "role": "洋流儀式主持者",
+      "description": "帝國年齡最長的祭司，已失去視力，但能感知水流和生物電，對深淵祭壇的每一塊黑石都了如指掌。她相信地震是洋流之母在呼叫，但具體呼叫的是什麼，她不敢明說。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_002",
+      "chat_enabled": true
+    },
+    {
+      "id": "char_003",
+      "name": "舊物師",
+      "role": "沉船墓地研究者",
+      "description": "被允許進入沉船墓地的唯一平民，專門研究陸地文物。他發現了一份來自500年前的陸地航海日誌，上面記載了深海帝國的詳細地圖——那時帝國還沒有建立。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_003",
+      "chat_enabled": true
+    }
+  ],
+  "stories": [
+    {
+      "id": "story_001",
+      "story_title": "裂谷的呼喚",
+      "current_node_id": "node_005",
+      "story_type": [
+        "奇幻",
+        "冒險"
+      ],
+      "script_scene_tags": [],
+      "story_tag": [],
+      "gameplay_type": "主叙事",
+      "story_rules": "",
+      "story_opening": "地震第七次發生的清晨，珊瑚王都的發光樹全部熄滅了三秒鐘。\n\n三秒之後，一切恢復如常。沒有人談論這件事，但每一個深海居民的發光器官都同時閃過一種顏色——那是最古老的警戒色，三百年來從未被啟動過。\n\n地熱裂谷的禁令通告第二天就被撤銷了。女王的命令：需要親眼確認裂谷裡有什麼。",
+      "story_content": "深海帝國面臨存亡危機，一系列不尋常的地震動搖了三千年的文明根基。玩家扮演受女王委派的秘密調查員，深入地熱裂谷探索真相，在古老的神話與現實的科學解釋之間尋找答案。",
+      "roles": [],
+      "npcs": []
+    }
+  ]
+}

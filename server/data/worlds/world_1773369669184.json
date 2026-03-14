@@ -1,0 +1,146 @@
+{
+  "world": {
+    "world_name": "暗夜都市",
+    "tagline": "這座城市吃人，你只是還沒輪到",
+    "genre": "都市靈異 / 懸疑",
+    "tone": "壓抑 驚悚 都市",
+    "premise": "現代都市的夜晚隱藏著另一套規則。午夜便利店從不打烊，但三點到四點之間結帳的顧客有一半不是人。廢棄醫院的頂樓有人每晚開燈，但那棟樓已停電三年。典當行的老闆收一切物品，但他要的不是錢，而是記憶。一個調查記者決定追查，只是他不知道，有些東西，被看見了就不會讓你離開。",
+    "core_rules": [
+      "靈異事件在凌晨三點到四點達到峰值，俗稱「鬼時刻」。",
+      "不可主動對不明存在說出自己的名字，說出即等同邀請。",
+      "神秘典當行的規則：交換物必須是珍貴的記憶，不得是謊言，否則代價由老闆決定。",
+      "廢棄醫院的規則：進去之前要在門口說出離開的時間，不說則可能找不到出口。"
+    ],
+    "id": "world_1773369669184",
+    "cover_image_url": "",
+    "map_background_url": ""
+  },
+  "nodes": [
+    {
+      "id": "node_001",
+      "name": "午夜便利店",
+      "node_type": "location",
+      "description": "24小時營業的便利店，位於城市最安靜的街角。店員是換了一批又一批的年輕人，但不知為何老闆從不換。三點到四點之間，收銀機不會列印收據。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 400,
+        "y": 200
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_002",
+      "name": "廢棄醫院",
+      "node_type": "location",
+      "description": "停業三年的舊醫院，官方解釋是建築安全問題。頂樓的燈每晚亮，每天清晨滅。沒有人看到有人進出，但醫院的停車場每天早上有一輛不同的車。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 700,
+        "y": 150
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_003",
+      "name": "地下通道",
+      "node_type": "location",
+      "description": "連接舊城區各建築的廢棄管道系統，圖紙在七十年代就丟失了。走進去的人都說，裡面比外面看起來要大得多，而且某些走廊，無論你走多久都無法通過。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 250,
+        "y": 400
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_004",
+      "name": "大廈天台",
+      "node_type": "location",
+      "description": "城市中心最高樓的頂層，入口被物業封鎖，但天台上有人生活的痕跡——帳篷、食物包裝、一本沒有書名的筆記本。筆記本上的字是各種語言，但內容全部相同。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 650,
+        "y": 400
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_005",
+      "name": "神秘典當行",
+      "node_type": "location",
+      "description": "沒有招牌的當舖，藏在小巷深處，橱窗擺著各種年代的物品。老闆說他收一切，他的收費方式讓每個進去過的人都輕描淡寫地說「沒什麼特別」，但之後都無法回憶起某段具體的往事。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 200,
+        "y": 250
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    }
+  ],
+  "characters": [
+    {
+      "id": "char_001",
+      "name": "宋行",
+      "role": "調查記者",
+      "description": "在地方報紙工作了八年的中年記者，以報道冷案著稱。最近收到一封匿名信，信上只有一個地址：神秘典當行，和一句話：「你找的人在那裡。」",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_001",
+      "chat_enabled": true
+    },
+    {
+      "id": "char_002",
+      "name": "無名典當行老闆",
+      "role": "典當行主人",
+      "description": "說話輕柔、永遠穿著整齊中山裝的老人，外表六十歲但言行像是見過更長遠的事物。他說他的典當行開了很久，久到他記不清起點，但每一筆交易他都記得。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_005",
+      "chat_enabled": true
+    },
+    {
+      "id": "char_003",
+      "name": "鏡中人",
+      "role": "廢棄醫院的存在",
+      "description": "沒有具體形態，只在鏡子、玻璃和靜水中出現，模仿觀看者的外形但細節永遠差那麼一點。試圖與它溝通的人說，它的眼睛方向，永遠跟倒影應有的方向相反。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_002",
+      "chat_enabled": true
+    }
+  ],
+  "stories": [
+    {
+      "id": "story_001",
+      "story_title": "失憶的代價",
+      "current_node_id": "node_005",
+      "story_type": [
+        "靈異",
+        "懸疑"
+      ],
+      "script_scene_tags": [],
+      "story_tag": [],
+      "gameplay_type": "主叙事",
+      "story_rules": "",
+      "story_opening": "典當行的鈴聲很輕，輕到宋行懷疑是自己的幻覺。\n\n「你要賣什麼？」老闆從盒子後面抬起頭，語氣像是已經等了很久。\n\n「我想找一個人。」宋行把那封匿名信放在玻璃台上。「那封信說，他在這裡。」\n\n老闆看了一眼信，然後看向宋行：「他確實在這裡。但你需要用某樣東西換。你有什麼是你真正珍惜的記憶嗎？」",
+      "story_content": "記者宋行接到神秘線索，追查一系列與城市靈異現象相關的失蹤案件。每一個線索都指向更深的謎底，而他越調查，就越發現某些東西正在主動配合他的調查——因為它希望被找到。",
+      "roles": [],
+      "npcs": []
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "world": {
+    "id": "world_2008",
+    "world_name": "2008年的下午",
+    "tagline": "你醒在千禧年的午后。",
+    "premise": "记忆回廊是一个由千禧年集体记忆碎片交织而成的超现实空间。这里的时间永远凝固在2000年至2010年之间的某个慵懒午后，地点来自曾经真实存在的老商场、家属楼、少年宫和游乐园，但都被梦境扭曲重组。空间逻辑模糊，一条走廊可能通往十年前的另一座城市，一扇门后或许是记忆深处的教室。强烈的怀旧情绪会将现实中的迷失者“卡”入此处，他们在这里徘徊，与自己的童年投影相遇，却永远无法触及。温暖的阳光、模糊的广播、沙沙的电视雪花，共同构成一种既治愈又孤独的异界氛围。据说，如果能找到自己的记忆核心，或许就能离开，但更多人选择永远留在这片温柔的乡愁里。",
+    "genre": "超现实怀旧/心理探索",
+    "tone": "迷离、温暖、孤寂、诡异",
+    "cover_image_url": "/uploads/1773331378811_71gawx.png",
+    "map_background_url": "/uploads/1773334066314_fgc58t.png",
+    "core_rules": [
+      "时间在这里模糊不清，永远停留在2008年之间的某个午后，电视里在播2008年奥运会的新闻。",
+      "如果在一个地方停留太久，你会开始遗忘现实世界，逐渐成为回廊的一部分。",
+      "回廊里偶尔会出现“清醒者”——能与你交流的迷失者，但他们可能隐藏着秘密。",
+      "梦境越深，画面越模糊，当完全看不清时，你就永远留在这里了。"
+    ],
+    "background_music_url": "/uploads/1773373780878_illxcm.mp4"
+  },
+  "nodes": [
+    {
+      "id": "node_001",
+      "name": "蓝玻璃家属楼",
+      "node_type": "location",
+      "description": "一栋老式六层楼房，外墙贴满蓝色玻璃，楼道里光线昏暗，每户门上都贴着褪色的春联。楼道里回荡着电视声和炒菜声，但敲门却无人应答。",
+      "image_url": "/uploads/1773335135688_da2fb5.png",
+      "icon_url": "/uploads/1773335147302_ys41ge.png",
+      "map_position": {
+        "x": 150,
+        "y": 200
+      },
+      "state": "discovered",
+      "triggers": [
+        "event_001_1"
+      ],
+      "events": [
+        {
+          "id": "event_001_1",
+          "type": "chat",
+          "title": "与陈奶奶聊天",
+          "trigger_condition": "",
+          "content_id": "char_002"
+        }
+      ]
+    },
+    {
+      "id": "node_002",
+      "name": "废弃少年宫",
+      "node_type": "location",
+      "description": "三层建筑，大厅里有座褪色的滑梯，墙上挂着“计算机教室”的牌子。教室里的老式电脑屏幕上闪烁着雪花，偶尔闪过一行字：“欢迎回来”。",
+      "image_url": "/uploads/1773335175635_cfvt9t.png",
+      "icon_url": "/uploads/1773335180515_l055bk.png",
+      "map_position": {
+        "x": 400,
+        "y": 150
+      },
+      "state": "discovered",
+      "triggers": [
+        "event_002_1"
+      ],
+      "events": [
+        {
+          "id": "event_002_1",
+          "type": "chat",
+          "title": "与张老师聊天",
+          "trigger_condition": "",
+          "content_id": "char_003"
+        }
+      ]
+    },
+    {
+      "id": "node_003",
+      "name": "空荡商场",
+      "node_type": "location",
+      "description": "千禧年初的百货商场，自动扶梯静止不动，玻璃柜里还摆着落灰的芭比娃娃和四驱车。广播里循环播放着“亲爱的顾客，您好”，但没有任何人。",
+      "image_url": "/uploads/1773335208039_cb76k3.png",
+      "icon_url": "/uploads/1773335210233_luvzac.png",
+      "map_position": {
+        "x": 600,
+        "y": 500
+      },
+      "state": "discovered",
+      "triggers": [
+        "event_003_1"
+      ],
+      "events": [
+        {
+          "id": "event_003_1",
+          "type": "chat",
+          "title": "与小卖部老板娘聊天",
+          "trigger_condition": "",
+          "content_id": "char_006"
+        }
+      ]
+    },
+    {
+      "id": "node_004",
+      "name": "街角报刊亭",
+      "node_type": "location",
+      "description": "一个绿色铁皮报刊亭，玻璃窗上贴着过期的报纸和《当代歌坛》杂志封面。亭内无人，收音机沙沙作响，偶尔传出几句模糊的天气预报。",
+      "image_url": "/uploads/1773335215097_ktpgjc.png",
+      "icon_url": "/uploads/1773335216727_nsiibj.png",
+      "map_position": {
+        "x": 250,
+        "y": 700
+      },
+      "state": "discovered",
+      "triggers": [
+        "event_004_1"
+      ],
+      "events": [
+        {
+          "id": "event_004_1",
+          "type": "chat",
+          "title": "与老周聊天",
+          "trigger_condition": "",
+          "content_id": "char_001"
+        }
+      ]
+    },
+    {
+      "id": "node_005",
+      "name": "夕阳游乐园",
+      "node_type": "location",
+      "description": "一座小型游乐园，旋转木马独自转动，发出吱呀的机械声。摩天轮静止，轿厢的窗户映着永远不变的晚霞。地上散落着棉花糖的竹签。",
+      "image_url": "/uploads/1773335219831_5hlov0.png",
+      "icon_url": "/uploads/1773335221926_acogb8.png",
+      "map_position": {
+        "x": 800,
+        "y": 300
+      },
+      "state": "discovered",
+      "triggers": [
+        "event_005_1"
+      ],
+      "events": [
+        {
+          "id": "event_005_1",
+          "type": "chat",
+          "title": "与小马聊天",
+          "trigger_condition": "",
+          "content_id": "char_004"
+        }
+      ]
+    },
+    {
+      "id": "node_006",
+      "name": "无尽走廊",
+      "node_type": "location",
+      "description": "一条铺着米色瓷砖的长廊，两侧是相同的乳白色木门，每扇门上都贴着“200X级”的班牌。走廊尽头传来体育老师的哨声，却永远走不到头。",
+      "image_url": "/uploads/1773335227923_mhhl8o.png",
+      "icon_url": "/uploads/1773335229984_u11v7g.png",
+      "map_position": {
+        "x": 500,
+        "y": 800
+      },
+      "state": "discovered",
+      "triggers": [
+        "event_006_1"
+      ],
+      "events": [
+        {
+          "id": "event_006_1",
+          "type": "chat",
+          "title": "与网吧网管聊天",
+          "trigger_condition": "",
+          "content_id": "char_005"
+        }
+      ]
+    },
+    {
+      "id": "node_007",
+      "name": "中关村电子城",
+      "node_type": "location",
+      "description": "海龙电子卖场二楼，柜台里摆着魅族M6、纽曼MP3，墙上贴着“酷睿双核”的海报。人声鼎沸，装机的、砍价的、推销盗版光盘的。",
+      "image_url": "/uploads/1773335295797_n99uni.png",
+      "icon_url": "/uploads/1773335297445_nh63di.png",
+      "map_position": {
+        "x": 700,
+        "y": 650
+      },
+      "state": "discovered",
+      "triggers": [
+        "event_007_1"
+      ],
+      "events": [
+        {
+          "id": "event_007_1",
+          "type": "story",
+          "title": "中关村风云",
+          "trigger_condition": "",
+          "content_id": "story_001"
+        }
+      ]
+    },
+    {
+      "id": "node_008",
+      "name": "学校",
+      "node_type": "location",
+      "description": "黑板上写着高考倒计时，课桌上堆满试卷和《五年高考三年模拟》。阳光透过蓝色玻璃洒进来，同学们埋头做题。",
+      "image_url": "/uploads/1773335299395_v8nfpg.png",
+      "icon_url": "/uploads/1773335301085_sjbnen.png",
+      "map_position": {
+        "x": 350,
+        "y": 450
+      },
+      "state": "discovered",
+      "triggers": [
+        "event_008_1"
+      ],
+      "events": [
+        {
+          "id": "event_008_1",
+          "type": "story",
+          "title": "冲刺百天，我要上北大",
+          "trigger_condition": "",
+          "content_id": "story_002"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "char_001",
+      "name": "老周",
+      "role": "报刊亭老板",
+      "description": "一个中年男人，永远站在报刊亭旁，整理着永远不会减少的杂志。他偶尔会递给你一瓶汽水，说“这是你小时候最爱的”。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_004",
+      "chat_enabled": true
+    },
+    {
+      "id": "char_002",
+      "name": "陈奶奶",
+      "role": "家属楼的邻居",
+      "description": "一位满头银发的老人，总是在楼道里择菜或晒太阳。她会招呼你“进来喝碗绿豆汤”，但她的屋子里只有老照片和收音机。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_001",
+      "chat_enabled": true
+    },
+    {
+      "id": "char_003",
+      "name": "张老师",
+      "role": "少年宫计算机教员",
+      "description": "戴着厚眼镜的中年人，永远在计算机教室里擦拭老式电脑。他会教你用BASIC语言，但屏幕上显示的永远是你儿时玩过的游戏。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_002",
+      "chat_enabled": true
+    },
+    {
+      "id": "char_004",
+      "name": "小马",
+      "role": "旋转木马管理员",
+      "description": "穿着蓝色工作服的年轻人，拿着扳手却从不修理。他坐在控制台旁，一遍遍放着《童话》，告诉你“木马永远不会停”。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_005",
+      "chat_enabled": true
+    },
+    {
+      "id": "char_005",
+      "name": "网吧网管",
+      "role": "“蓝极速”网管",
+      "description": "染着黄毛的男孩，穿着“蓝极速网吧”的工作服，嘴里永远嚼着大大泡泡糖。他会说“包夜五块”，但网吧里只有你一个人。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_006",
+      "chat_enabled": true
+    },
+    {
+      "id": "char_006",
+      "name": "小卖部老板娘",
+      "role": "小卖部阿姨",
+      "description": "围着碎花围裙的中年妇女，守在玻璃柜台后面。柜台里摆着大大卷、小浣熊干脆面、流口水酸奶。她会说“今天刚进的货”。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_003",
+      "chat_enabled": true
+    }
+  ],
+  "stories": [
+    {
+      "id": "story_001",
+      "story_title": "中关村风云",
+      "current_node_id": "node_007",
+      "story_type": [
+        "都市"
+      ],
+      "script_scene_tags": [
+        "逆袭",
+        "冒险"
+      ],
+      "story_tag": [
+        "大男主",
+        "反套路",
+        "扮猪吃虎"
+      ],
+      "gameplay_type": "主叙事",
+      "story_rules": "",
+      "story_opening": "2008年9月15日，雷曼兄弟破产的消息传遍全球。陈默从海龙电子城二楼的柜台后面醒来，手里攥着一份皱巴巴的商业计划书——关于自研芯片的构想，写于三年前。他猛地坐起来，看了眼手机：诺基亚N95，屏幕显示2008年9月15日，下午2点30分。他明明记得自己刚刚在2024年的董事会上心脏病发，怎么回到了这里？卖场里人声鼎沸，装机的、砍价的、推销盗版光盘的，一切熟悉得可怕。他站起身，走到柜台前，玻璃板下压着一张当天的《北京晚报》，头版头条：“金融危机席卷全球，中关村电子卖场遭遇寒冬”。他翻开报纸，里面掉出一张便签，上面是他自己的笔迹：“陈默，如果你看到这张纸条，记住，你有十年的时间。别浪费。”他抬起头，看见卖场深处的电梯门打开，走出来一个年轻的自己——那是2005年刚来北京创业的他，背着双肩包，满脸青涩。",
+      "story_content": "故事开始时，陈默带着未来16年的记忆回到了2008年金融危机爆发的第一天。他25岁，刚刚在中关村租下一个柜台，做MP3和组装机生意，账户里只有借来的5万块钱。",
+      "roles": [
+        {
+          "role_name": "陈默",
+          "role_identity": [
+            "创业者",
+            "重生者"
+          ],
+          "role_background": "35岁科技公司CEO，因心脏病猝死后重生回2008年。",
+          "role_secret": "他重生后发现世界有些细节和他记忆不符",
+          "role_goal": "打造科技帝国"
+        }
+      ],
+      "npcs": [
+        {
+          "npc_name": "老韩",
+          "npc_identity": [
+            "柜台老板",
+            "中关村元老"
+          ],
+          "npc_background": "50多岁，在中关村干了二十年。",
+          "npc_secret": "他可能也是重生者"
+        },
+        {
+          "npc_name": "小周",
+          "npc_identity": [
+            "装机小哥"
+          ],
+          "npc_background": "18岁，从技校毕业来卖场打工。",
+          "npc_secret": "他后来会成为电商巨头高管"
+        }
+      ]
+    },
+    {
+      "id": "story_002",
+      "story_title": "冲刺百天，我要上北大",
+      "current_node_id": "node_008",
+      "story_type": [
+        "校园"
+      ],
+      "script_scene_tags": [
+        "逆袭",
+        "穿越",
+        "青春"
+      ],
+      "story_tag": [
+        "反套路",
+        "打脸虐渣",
+        "大男主"
+      ],
+      "gameplay_type": "主叙事",
+      "story_rules": "",
+      "story_opening": "2008年3月12日，距离高考还有87天。林辰从堆满试卷的课桌上抬起头，黑板上的倒计时刺眼地亮着。他揉了揉眼睛，发现自己手里握着一支已经没水的圆珠笔，笔杆上刻着“高三（7）班 林辰”。",
+      "story_content": "故事开始时，林辰带着38岁的人生阅历和商业头脑回到了2008年高考前的教室。他曾经因为网恋耽误学习，高考失利。",
+      "roles": [
+        {
+          "role_name": "林辰",
+          "role_identity": [
+            "高三学生",
+            "重生者"
+          ],
+          "role_background": "38岁互联网公司CEO，因心梗猝死后重生回18岁。",
+          "role_secret": "他当年网恋的对象其实是同班男生假扮",
+          "role_goal": "考上北大"
+        }
+      ],
+      "npcs": [
+        {
+          "npc_name": "班主任",
+          "npc_identity": [
+            "语文老师"
+          ],
+          "npc_background": "40岁，严厉但负责。",
+          "npc_secret": "她其实也是重生者"
+        },
+        {
+          "npc_name": "同桌小雨",
+          "npc_identity": [
+            "同班同学"
+          ],
+          "npc_background": "18岁，成绩中等，喜欢周杰伦。",
+          "npc_secret": "她后来成为知名插画师"
+        }
+      ]
+    }
+  ]
+}

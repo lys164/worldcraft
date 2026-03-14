@@ -1,0 +1,146 @@
+{
+  "world": {
+    "world_name": "諸神黃昏",
+    "tagline": "末日之戰，命運早已寫定",
+    "genre": "北歐神話",
+    "tone": "史詩 悲壯 命運",
+    "premise": "諸神預言已然開始應驗。芬里爾咬斷了鎖鏈，耶夢加得離開了深海，洛基從地下解脫。奧丁站在彩虹橋上，看著前來的霜巨人大軍，他知道諸神黃昏已無法阻止，但或許，在這最後的戰爭中，可以改寫命運的結局。",
+    "core_rules": [
+      "諸神的命運由命運女神諾倫三姐妹早已刻寫，但人類的選擇仍可影響戰局走向。",
+      "阿斯加德的門戶由海姆達爾守護，一聲號角聲傳遍九界。",
+      "世界樹伊格德拉修爾連結九大世界，但每次諸神黃昏都會削弱其根部。",
+      "神明無法直接干涉人類世界的戰爭，只能借助英靈戰士（瓦爾基里）傳遞意志。"
+    ],
+    "id": "world_1773369659658",
+    "cover_image_url": "",
+    "map_background_url": ""
+  },
+  "nodes": [
+    {
+      "id": "node_001",
+      "name": "阿斯加德宮殿",
+      "node_type": "location",
+      "description": "諸神之城，瓦爾哈拉聖殿矗立其中。成千上萬英靈戰士在此歡宴，等待諸神黃昏的最後一戰。奧丁坐在最高位，右眼空洞，左眼洞悉一切。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 500,
+        "y": 100
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_002",
+      "name": "世界樹根部",
+      "node_type": "location",
+      "description": "伊格德拉修爾的根系延伸至九界深處，聖泉米米爾之泉在此流淌。奧丁曾在此用眼睛換取智慧，而現在樹根開始腐爛，黑色的液體沿著幹部向上蔓延。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 300,
+        "y": 350
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_003",
+      "name": "彩虹橋",
+      "node_type": "location",
+      "description": "連結阿斯加德與中土世界的橋樑，由海姆達爾永恆守護。橋的另一端，霜巨人的先頭部隊已在聚集，海姆達爾的號角隨時可能吹響。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 750,
+        "y": 200
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_004",
+      "name": "巨人之地",
+      "node_type": "location",
+      "description": "約頓海姆的凍土平原，霜巨人和火巨人在此集結，等待蘇爾特的命令。洛基已在此宣告他的立場，而他的孩子芬里爾和耶夢加得也在那團黑暗之中。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 850,
+        "y": 450
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_005",
+      "name": "冥界入口",
+      "node_type": "location",
+      "description": "海拉女神統治的冥界赫爾之門，死亡的人都在此等候。芙麗嘉的幼子巴德爾已在此處，而預言中諸神黃昏後世界重生的「新芽」，也被藏在冥界的最深處。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 200,
+        "y": 500
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    }
+  ],
+  "characters": [
+    {
+      "id": "char_001",
+      "name": "奧丁",
+      "role": "諸神之父",
+      "description": "獨眼、戴寬邊帽、手持長槍岡尼爾的戰神。他早知諸神黃昏的結局，但選擇在最後一刻告訴索爾一個秘密。那個秘密，或許比諸神的存亡更重要。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_001",
+      "chat_enabled": true
+    },
+    {
+      "id": "char_002",
+      "name": "洛基",
+      "role": "混亂之神",
+      "description": "傷痕遍布的詭計之神，鎖鏈已斷，但他的表情並非勝利。他說他不是在毀滅，而是在糾正一個錯誤。那個錯誤，從諾倫三姐妹寫下第一個命運的時候就存在了。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_004",
+      "chat_enabled": true
+    },
+    {
+      "id": "char_003",
+      "name": "海姆達爾",
+      "role": "彩虹橋守衛者",
+      "description": "站在橋上不眠不休的神明，他的視野可以看到九界的每個角落，他的耳朵能聽到草葉生長的聲音。他已看到諸神黃昏的每一個細節，只是不知道，那個細節裡有沒有任何人活下來。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_003",
+      "chat_enabled": true
+    }
+  ],
+  "stories": [
+    {
+      "id": "story_001",
+      "story_title": "末日前夜",
+      "current_node_id": "node_001",
+      "story_type": [
+        "神話",
+        "史詩"
+      ],
+      "script_scene_tags": [],
+      "story_tag": [],
+      "gameplay_type": "主叙事",
+      "story_rules": "",
+      "story_opening": "英靈戰士最後一次在瓦爾哈拉聖殿舉杯。奧丁沒有喝酒，他站在窗邊，看著遠方彩虹橋的方向。\n\n「父神，您有遺憾嗎？」一個年輕的英靈問。\n\n奧丁沉默了很久。\n\n「有。我的遺憾，是我看見了命運，但我從未嘗試改變它。直到現在。」",
+      "story_content": "玩家以一名被奧丁秘密傳喚的英靈戰士身份，在諸神黃昏中執行一項連其他神明都不知道的任務：在終末之戰的混亂中，找到被藏在冥界的「新世界種子」，確保下一個世界能夠誕生。",
+      "roles": [],
+      "npcs": []
+    }
+  ]
+}

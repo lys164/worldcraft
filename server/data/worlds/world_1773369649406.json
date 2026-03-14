@@ -1,0 +1,146 @@
+{
+  "world": {
+    "world_name": "星際前哨",
+    "tagline": "宇宙的邊緣，人類最後的燈火",
+    "genre": "科幻 / 宇宙探索",
+    "tone": "孤獨 宏偉 希望",
+    "premise": "公元2387年，人類已在銀河系建立了數百個殖民地。但第十七號前哨站突然失去聯絡，聯合地球委員會派遣最後一艘快速偵察艦前往調查。抵達後，他們發現前哨站依然完好，但所有的人都憑空消失，只有一個訊號一直在重複播放：「不要打開蟲洞。」",
+    "core_rules": [
+      "超光速航行需要消耗大量「暗能量晶體」，每次跳躍都是不可逆的資源消耗。",
+      "蟲洞不穩定，進入前必須完成三重校準，失敗率為23%。",
+      "與外星文明接觸必須遵循「靜默協議」，主動發射訊號是嚴重違規。",
+      "前哨站AI（哨兵系統）擁有緊急啟動自毀的最高權限。"
+    ],
+    "id": "world_1773369649406",
+    "cover_image_url": "",
+    "map_background_url": ""
+  },
+  "nodes": [
+    {
+      "id": "node_001",
+      "name": "軌道空間站",
+      "node_type": "location",
+      "description": "第十七號前哨站的核心設施，環繞在礦石行星L-9軌道上的圓環形建築。艙內一片狼藉，像是有人匆忙離開，但生命維持系統仍在運轉，空氣新鮮得令人發毛。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 500,
+        "y": 200
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_002",
+      "name": "礦石行星L-9",
+      "node_type": "location",
+      "description": "前哨站的資源供應星球，地表佈滿稀有暗能量礦脈。礦坑深處出現了新的通道，非機器開鑿，岩石邊緣光滑如切割，走向指向行星核心。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 250,
+        "y": 400
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_003",
+      "name": "蟲洞出口",
+      "node_type": "location",
+      "description": "前哨站建立的目的就是監測這個天然蟲洞。訊號說不要打開，但蟲洞對面的訊號顯示——它兩天前自行打開了一次，持續了十七秒。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 800,
+        "y": 200
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_004",
+      "name": "廢棄殖民艙",
+      "node_type": "location",
+      "description": "前哨站的生活區模組，三十個居住艙整整齊齊，個人物品完好無缺，但每一艘緊急逃生艙都在原位，從未啟動過。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 400,
+        "y": 450
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    },
+    {
+      "id": "node_005",
+      "name": "恒星觀測台",
+      "node_type": "location",
+      "description": "安裝在前哨站頂端的觀測設施，360度全視野。觀測日誌的最後一條記錄：「它在看我們。」之後所有攝像頭的角度都被手動調整至同一個方向。",
+      "image_url": "",
+      "icon_url": "",
+      "map_position": {
+        "x": 700,
+        "y": 400
+      },
+      "state": "discovered",
+      "triggers": [],
+      "events": []
+    }
+  ],
+  "characters": [
+    {
+      "id": "char_001",
+      "name": "機長安娜",
+      "role": "偵察艦指揮官",
+      "description": "二十年飛行經驗的老兵，以冷靜著稱，這次是她最後一次任務，退休後計畫在火星殖民地開農場。到達前哨站後，她的決策越來越反常——她說她聽到了訊號背後的另一條訊息。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_001",
+      "chat_enabled": true
+    },
+    {
+      "id": "char_002",
+      "name": "哨兵AI",
+      "role": "前哨站人工智慧",
+      "description": "管理前哨站所有系統的AI，目前狀態異常：它回答所有問題都完全正常，但主動提供信息的積極性比設計值低了62%。它說它在等待某人回來。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_001",
+      "chat_enabled": true
+    },
+    {
+      "id": "char_003",
+      "name": "地質學家陳明宇",
+      "role": "偵察艦科學官",
+      "description": "剛完成博士學位的年輕研究者，對礦石行星L-9上的未知通道著迷到忘記害怕。他在通道內採集到了不屬於任何已知星系的岩石樣本。",
+      "avatar_url": "",
+      "portrait_url": "",
+      "current_node_id": "node_002",
+      "chat_enabled": true
+    }
+  ],
+  "stories": [
+    {
+      "id": "story_001",
+      "story_title": "十七秒",
+      "current_node_id": "node_003",
+      "story_type": [
+        "科幻",
+        "懸疑"
+      ],
+      "script_scene_tags": [],
+      "story_tag": [],
+      "gameplay_type": "主叙事",
+      "story_rules": "",
+      "story_opening": "警報聲在空間站走廊迴蕩了三秒才停下。哨兵系統的聲音在靜默後開口：「蟲洞觀測記錄已上傳至你的終端。最後一條記錄時間：七十二小時前。」\n\n機長安娜在恒星觀測台看著那個黑色的圓環。蟲洞另一側有什麼東西，在那十七秒裡，進來過。",
+      "story_content": "玩家加入偵察艦小組，調查第十七號前哨站失聯事件。每一個空艙、每一條日誌都是謎題的一部分，最終發現的真相不是人類的敵人，而是人類不曾設想過的另一種存在形式。",
+      "roles": [],
+      "npcs": []
+    }
+  ]
+}
