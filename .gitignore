@@ -12,6 +12,12 @@ dist
 dist-ssr
 *.local
 
+# Runtime data (persisted via Docker volumes, not tracked in git)
+server/data/uploads/
+server/data/worlds/
+server/data/activity/
+server/data/comments/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
